@@ -72,12 +72,7 @@
       "startDate": "2023-09-01",
       "endDate": "2023-10-01",
       "score": "",
-      "courses": [
-        "Python",
-        "Software Development",
-        "Test-driven Development (TDD)",
-        "Agile Methodologies"
-      ]
+      "courses": ["Python", "Software Development", "Test-driven Development (TDD)", "Agile Methodologies"]
     },
     {
       "institution": "Google Cybersecurity Professional Certificate",
@@ -88,12 +83,7 @@
       "startDate": "2023-07-01",
       "endDate": "2023-08-01",
       "score": "",
-      "courses": [
-        "Network Security",
-        "Vulnerability Management",
-        "Incident Response",
-        "Cybersecurity Best Practices"
-      ]
+      "courses": ["Network Security", "Vulnerability Management", "Incident Response", "Cybersecurity Best Practices"]
     },
     {
       "institution": "Generation IT Support with Cybersecurity",
@@ -104,11 +94,7 @@
       "startDate": "2023-05-01",
       "endDate": "2023-07-01",
       "score": "",
-      "courses": [
-        "IT Systems Knowledge",
-        "Troubleshooting Techniques",
-        "Customer Support Skills"
-      ]
+      "courses": ["IT Systems Knowledge", "Troubleshooting Techniques", "Customer Support Skills"]
     },
     {
       "institution": "Google IT Support Professional Certificate",
@@ -119,12 +105,7 @@
       "startDate": "2021-03-01",
       "endDate": "2021-04-01",
       "score": "",
-      "courses": [
-        "Troubleshooting",
-        "Network Management",
-        "Cybersecurity",
-        "Customer-oriented IT Assistance"
-      ]
+      "courses": ["Troubleshooting", "Network Management", "Cybersecurity", "Customer-oriented IT Assistance"]
     },
     {
       "institution": "National University",
@@ -168,26 +149,17 @@
     {
       "name": "Incident dashboard technologies",
       "level": "Advanced",
-      "keywords": [
-        "Chronicle",
-        "Splunk"
-      ]
+      "keywords": ["Chronicle", "Splunk"]
     },
     {
       "name": "Network Protocol Analyzers",
       "level": "Advanced",
-      "keywords": [
-        "Wireshark",
-        "tcpdump"
-      ]
+      "keywords": ["Wireshark", "tcpdump"]
     },
     {
       "name": "Programming",
       "level": "Intermediate",
-      "keywords": [
-        "SQL",
-        "Python"
-      ]
+      "keywords": ["SQL", "Python"]
     },
     {
       "name": "Linux command line",
@@ -222,12 +194,7 @@
     {
       "name": "Microsoft Office Suite",
       "level": "Advanced",
-      "keywords": [
-        "Word",
-        "Excel",
-        "PowerPoint",
-        "Outlook"
-      ]
+      "keywords": ["Word", "Excel", "PowerPoint", "Outlook"]
     },
     {
       "name": "Penetration Testing",
@@ -275,28 +242,15 @@
   "interests": [
     {
       "name": "Music",
-      "keywords": [
-        "Playing Guitar",
-        "Attending Concerts",
-        "Discovering New Artists",
-        "Producing Music"
-      ]
+      "keywords": ["Playing Guitar", "Attending Concerts", "Discovering New Artists", "Producing Music"]
     },
     {
       "name": "Fitness",
-      "keywords": [
-        "Running",
-        "Weightlifting",
-        "Swimming"
-      ]
+      "keywords": ["Running", "Weightlifting", "Swimming"]
     },
     {
       "name": "Reading",
-      "keywords": [
-        "Science Fiction",
-        "Non-Fiction",
-        "Self-Improvement"
-      ]
+      "keywords": ["Science Fiction", "Non-Fiction", "Self-Improvement"]
     }
   ]
 }
