@@ -2,14 +2,19 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of IT, Cybersecurity & Software Development projects.
+description: Music technology, IT and software development.
 nav: true
 nav_order: 3
 display_categories: [fun, work]
 horizontal: false
 ---
 
-<!-- pages/projects.md -->
+## [SoulFrame](/#work)
+
+I’m developing a listening and revision tool for producers working with AI-generated tracks.
+
+## Earlier projects
+
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}
   <!-- Display categorized projects -->
