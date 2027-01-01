@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Setting Up an Active Directory Home Lab
-description: 
+description:
 img: assets/img/AD.jpg
 importance: 1
 category: fun
@@ -53,8 +53,3 @@ This project showcases my skills in setting up an Active Directory (AD) home lab
 <div style="position: relative; width: 100%; height: 0; padding-bottom: 56.25%;">
   <iframe src="https://www.youtube.com/embed/4SLPpQJ_OSk" style="position: absolute; width: 100%; height: 100%; left: 0; top: 0;" frameborder="0" allowfullscreen></iframe>
 </div>
-
-
-
-
-

@@ -1,12 +1,11 @@
 {
   "basics": {
     "name": "Ahmed Kordofani",
-    "label": "IT Professional",
+    "label": "Music Producer, Audio Engineer & Software Developer",
     "image": "",
     "email": "kord.ahmed.97@gmail.com",
-    "phone": "+447497186804",
     "url": "https://www.linkedin.com/in/ahmedkordofani",
-    "summary": "I'm an aspiring IT Professional with a growing interest in cybersecurity. I recently completed an intensive eight-week coding bootcamp at Makers Academy, which equipped me with Python programming skills and hands-on problem-solving abilities. Additionally, I deepened my understanding of cybersecurity through the Google Cybersecurity Specialization on Coursera. I'm dedicated to upholding digital asset integrity and confidentiality, and my goal is to enhance organizational security by uncovering potential threats and vulnerabilities. I'm eager to apply my skills and enthusiasm to contribute effectively to safeguarding digital landscapes in a cybersecurity role.",
+    "summary": "I produce and mix music as ChordOfAnnie and develop SoulFrame, a tool for producers working with AI-generated music.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -28,6 +27,13 @@
     ]
   },
   "work": [
+    {
+      "name": "ChordOfAnnie",
+      "position": "Freelance music producer and audio engineer",
+      "startDate": "2018",
+      "url": "https://chordofannie.com/",
+      "summary": "Original production, remixes, mixing, mastering and editing AI-generated drafts."
+    },
     {
       "name": "Makers Coding Bootcamp",
       "position": "Software Development Training",
@@ -143,26 +149,17 @@
     {
       "name": "Incident dashboard technologies",
       "level": "Advanced",
-      "keywords": [
-        "Chronicle",
-        "Splunk"
-      ]
+      "keywords": ["Chronicle", "Splunk"]
     },
     {
       "name": "Network Protocol Analyzers",
       "level": "Advanced",
-      "keywords": [
-        "Wireshark",
-        "tcpdump"
-      ]
+      "keywords": ["Wireshark", "tcpdump"]
     },
     {
       "name": "Programming",
       "level": "Intermediate",
-      "keywords": [
-        "SQL",
-        "Python"
-      ]
+      "keywords": ["SQL", "Python"]
     },
     {
       "name": "Linux command line",
@@ -197,12 +194,7 @@
     {
       "name": "Microsoft Office Suite",
       "level": "Advanced",
-      "keywords": [
-        "Word",
-        "Excel",
-        "PowerPoint",
-        "Outlook"
-      ]
+      "keywords": ["Word", "Excel", "PowerPoint", "Outlook"]
     },
     {
       "name": "Penetration Testing",
@@ -250,29 +242,15 @@
   "interests": [
     {
       "name": "Music",
-      "keywords": [
-        "Playing Guitar",
-        "Attending Concerts",
-        "Discovering New Artists",
-        "Producing Music"
-      ]
+      "keywords": ["Playing Guitar", "Attending Concerts", "Discovering New Artists", "Producing Music"]
     },
     {
       "name": "Fitness",
-      "keywords": [
-        "Running",
-        "Weightlifting",
-        "Swimming"
-      ]
+      "keywords": ["Running", "Weightlifting", "Swimming"]
     },
     {
       "name": "Reading",
-      "keywords": [
-        "Science Fiction",
-        "Non-Fiction",
-        "Self-Improvement"
-      ]
+      "keywords": ["Science Fiction", "Non-Fiction", "Self-Improvement"]
     }
   ]
-
 }

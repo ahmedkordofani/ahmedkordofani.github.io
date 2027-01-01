@@ -4,7 +4,7 @@ title: "Tech Bootcamp 1: Generation UK (IT & Cybersecurity)"
 date: 2024-03-05
 description: My experience at Generation UK.
 tags:
-categories: 
+categories:
 code_diff: true
 ---
 
