@@ -20,7 +20,7 @@ jobs:
       - name: Setup Node.js ⚙️
         uses: actions/setup-node@v4
       - name: Install Prettier 💾
-        run: npm install --save-dev --save-exact prettier @shopify/prettier-plugin-liquid
+        run: npm install --save-dev --save-exact prettier@3.10.3 @shopify/prettier-plugin-liquid@1.11.9
       - name: Prettier Check 🔎
         id: prettier
         run: npx prettier . --check
