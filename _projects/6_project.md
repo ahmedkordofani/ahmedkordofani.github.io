@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "Embarking on a Software Engineering Journey: Building Makersbnb"
-description: 
+description:
 img: assets/img/makers.png
 importance: 3
 category: work
