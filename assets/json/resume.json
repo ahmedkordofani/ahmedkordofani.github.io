@@ -1,12 +1,11 @@
 {
   "basics": {
     "name": "Ahmed Kordofani",
-    "label": "IT Professional",
+    "label": "Music Producer, Audio Engineer & Software Developer",
     "image": "",
     "email": "kord.ahmed.97@gmail.com",
-    "phone": "+447497186804",
     "url": "https://www.linkedin.com/in/ahmedkordofani",
-    "summary": "I'm an aspiring IT Professional with a growing interest in cybersecurity. I recently completed an intensive eight-week coding bootcamp at Makers Academy, which equipped me with Python programming skills and hands-on problem-solving abilities. Additionally, I deepened my understanding of cybersecurity through the Google Cybersecurity Specialization on Coursera. I'm dedicated to upholding digital asset integrity and confidentiality, and my goal is to enhance organizational security by uncovering potential threats and vulnerabilities. I'm eager to apply my skills and enthusiasm to contribute effectively to safeguarding digital landscapes in a cybersecurity role.",
+    "summary": "I produce and mix music as ChordOfAnnie and develop SoulFrame, a tool for producers working with AI-generated music.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -28,6 +27,13 @@
     ]
   },
   "work": [
+    {
+      "name": "ChordOfAnnie",
+      "position": "Freelance music producer and audio engineer",
+      "startDate": "2018",
+      "url": "https://chordofannie.com/",
+      "summary": "Original production, remixes, mixing, mastering and editing AI-generated drafts."
+    },
     {
       "name": "Makers Coding Bootcamp",
       "position": "Software Development Training",
@@ -66,7 +72,12 @@
       "startDate": "2023-09-01",
       "endDate": "2023-10-01",
       "score": "",
-      "courses": ["Python", "Software Development", "Test-driven Development (TDD)", "Agile Methodologies"]
+      "courses": [
+        "Python",
+        "Software Development",
+        "Test-driven Development (TDD)",
+        "Agile Methodologies"
+      ]
     },
     {
       "institution": "Google Cybersecurity Professional Certificate",
@@ -77,7 +88,12 @@
       "startDate": "2023-07-01",
       "endDate": "2023-08-01",
       "score": "",
-      "courses": ["Network Security", "Vulnerability Management", "Incident Response", "Cybersecurity Best Practices"]
+      "courses": [
+        "Network Security",
+        "Vulnerability Management",
+        "Incident Response",
+        "Cybersecurity Best Practices"
+      ]
     },
     {
       "institution": "Generation IT Support with Cybersecurity",
@@ -88,7 +104,11 @@
       "startDate": "2023-05-01",
       "endDate": "2023-07-01",
       "score": "",
-      "courses": ["IT Systems Knowledge", "Troubleshooting Techniques", "Customer Support Skills"]
+      "courses": [
+        "IT Systems Knowledge",
+        "Troubleshooting Techniques",
+        "Customer Support Skills"
+      ]
     },
     {
       "institution": "Google IT Support Professional Certificate",
@@ -99,7 +119,12 @@
       "startDate": "2021-03-01",
       "endDate": "2021-04-01",
       "score": "",
-      "courses": ["Troubleshooting", "Network Management", "Cybersecurity", "Customer-oriented IT Assistance"]
+      "courses": [
+        "Troubleshooting",
+        "Network Management",
+        "Cybersecurity",
+        "Customer-oriented IT Assistance"
+      ]
     },
     {
       "institution": "National University",
@@ -274,5 +299,4 @@
       ]
     }
   ]
-
 }
