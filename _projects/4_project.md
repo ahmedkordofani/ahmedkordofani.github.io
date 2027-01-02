@@ -2,7 +2,7 @@
 layout: page
 title: Setting Up an Active Directory Home Lab
 description:
-img: assets/img/AD.jpg
+img: assets/img/AD.jpeg
 importance: 1
 category: fun
 ---
