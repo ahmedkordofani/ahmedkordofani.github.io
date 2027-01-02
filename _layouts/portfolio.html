@@ -1,10 +1,9 @@
-{% raw %}
 <!doctype html>
 <html lang="en-GB">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Ahmed Kordofani — ChordOfAnnie &amp; SoulFrame</title>
+    <title>{% unless page.url == "/" %}{{ page.title | escape }} · {% endunless %}Ahmed Kordofani — ChordOfAnnie &amp; SoulFrame</title>
     <meta
       name="description"
       content="London music producer and audio engineer Ahmed Kordofani makes music as ChordOfAnnie and builds SoulFrame, a listening tool for producers."
@@ -171,14 +170,100 @@
           width: 100%;
         }
       }
+
+      .inner {
+        overflow-wrap: anywhere;
+      }
+      .inner h1 {
+        font-size: clamp(46px, 7vw, 88px);
+        line-height: 1.04;
+      }
+      .inner .headline {
+        font-size: clamp(36px, 5vw, 68px);
+        max-width: 24ch;
+      }
+      .inner h2 {
+        font-size: clamp(32px, 4vw, 42px);
+      }
+      .inner section > * {
+        min-width: 0;
+      }
+      .inner h2 a {
+        text-decoration: none;
+      }
+      .inner h2 a:hover {
+        text-decoration: underline;
+      }
+      .inner button {
+        color: inherit;
+        font: inherit;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        background: none;
+        border: none;
+        cursor: pointer;
+      }
+      .item + .item {
+        border-top: 1px solid var(--rule);
+        padding-top: 24px;
+      }
+      .reading {
+        max-width: 68ch;
+        margin: 0 auto 64px;
+      }
+      .reading p {
+        max-width: none;
+        line-height: 1.75;
+      }
+      .reading h2 {
+        margin-top: 48px;
+      }
+      .reading img {
+        max-width: 100%;
+        height: auto;
+      }
+      @media print {
+        body {
+          width: 100%;
+          font-size: 11pt;
+          color: black;
+          background: white;
+        }
+        nav,
+        footer,
+        aside button {
+          display: none;
+        }
+        .inner header,
+        .inner section {
+          display: block;
+          padding: 14px 0;
+        }
+        .inner h1 {
+          font-size: 32pt;
+        }
+        .inner h2,
+        .inner h3 {
+          font-size: 17pt;
+          break-after: avoid;
+        }
+        .item {
+          break-inside: avoid;
+        }
+        a[href^="mailto:"]::after {
+          content: " " attr(href);
+        }
+      }
     </style>
   </head>
   <body>
     <nav>
-      <strong>AK<em>.</em></strong
-      ><a href="#work">Work</a><a href="/blog/">Writing</a><a href="#press">Press</a><a href="#cv">CV</a><a href="#contact">Contact</a>
+      <strong
+        ><a href="/" aria-label="Ahmed Kordofani home">AK<em>.</em></a></strong
+      ><a href="/#work">Work</a><a href="/blog/">Writing</a><a href="/#press">Press</a><a href="/cv/">CV</a><a href="#contact">Contact</a>
     </nav>
     <main>
+      {% if page.url == "/" %}
       <header>
         <article>
           <small>London, UK &nbsp; / &nbsp; Music &amp; software</small>
@@ -187,7 +272,7 @@
             I produce and mix music as <b>ChordOfAnnie</b>. I’m also building <b>SoulFrame</b> to help producers decide what to change in an
             AI-generated track.
           </p>
-          <aside><a href="https://chordofannie.com/">Hear my work →</a><a href="#work">Explore projects ↓</a></aside>
+          <aside><a href="https://chordofannie.com/">Hear my work →</a><a href="/#work">Explore projects ↓</a></aside>
         </article>
         <svg viewBox="0 0 400 400" aria-hidden="true" fill="none" stroke="currentColor">
           <ellipse cx="200" cy="200" rx="188" ry="46" transform="rotate(0 200 200)" />
@@ -285,6 +370,9 @@
           <p><a href="/cv/">View my CV →</a></p>
         </div>
       </section>
+      {% else %}
+      <div class="inner">{{ content }}</div>
+      {% endif %}
     </main>
     <footer id="contact">
       <span>Ahmed Kordofani · London</span><a href="mailto:kord.ahmed.97@gmail.com">Email me</a
@@ -292,5 +380,3 @@
     </footer>
   </body>
 </html>
-
-{% endraw %}
