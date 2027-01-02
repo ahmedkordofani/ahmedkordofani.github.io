@@ -2,7 +2,7 @@
 layout: page
 title: A Journey Through the Google Cybersecurity Professional Program
 description:
-img: assets/img/cyber.jpg
+img: assets/img/cyber.jpeg
 importance: 2
 category: fun
 ---
