@@ -206,6 +206,13 @@ kramdown:
 include: ["_pages"]
 exclude:
   - assets/pdf/Ahmed_Kordofani_CV_2024.pdf
+  - _news/announcement_1.md
+  - _news/announcement_2.md
+  - _news/announcement_3.md
+  - _pages/news.md
+  - _projects/1_project.md
+  - _projects/2_project.md
+  - lighthouse_results
   - bin
   - CONTRIBUTING.md
   - CUSTOMIZE.md
@@ -244,6 +251,10 @@ plugins:
 
 # Sitemap settings
 defaults:
+  - scope:
+      path: "googlea83bc110727ceaca.html"
+    values:
+      sitemap: false
   - scope:
       path: "assets"
     values:
