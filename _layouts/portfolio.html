@@ -8,6 +8,34 @@
       name="description"
       content="London music producer and audio engineer Ahmed Kordofani makes music as ChordOfAnnie and builds SoulFrame, a listening tool for producers."
     />
+    <link rel="canonical" href="{{ page.url | absolute_url | escape }}" />
+    {% if page.url == "/" %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://ahmedkordofani.github.io/",
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "https://ahmedkordofani.github.io/#ahmed-kordofani",
+          "name": "Ahmed Kordofani",
+          "alternateName": "ChordOfAnnie",
+          "jobTitle": "Music producer and mixing engineer",
+          "url": "https://ahmedkordofani.github.io/",
+          "sameAs": [
+            "https://chordofannie.com/",
+            "https://www.linkedin.com/in/ahmedkordofani/",
+            "https://github.com/ahmedkordofani",
+            "https://www.youtube.com/@ChordOfAnnie",
+            "https://soundcloud.com/chordofannie",
+            "https://www.instagram.com/chordofannie/",
+            "https://www.tiktok.com/@chordofannie",
+            "https://www.facebook.com/ChordOfAnnie/"
+          ]
+        }
+      }
+    </script>
+    {% endif %}
     <style>
       * {
         box-sizing: border-box;
@@ -360,6 +388,10 @@
           <h3>That New Hit Song on Spotify? It Was Made by A.I.</h3>
           <p>I spoke about what I listen for in AI-generated songs and how I work with artists to give those tracks a more personal sound.</p>
           <a href="https://www.newyorker.com/culture/infinite-scroll/that-new-hit-song-on-spotify-it-was-made-by-ai">Read the interview coverage →</a>
+          <ul>
+            <li><a href="https://www.billboard.com/pro/ai-music-digital-sales-song-downloads-charts">Billboard — AI music and digital song sales</a></li>
+            <li><a href="https://www.linkedin.com/pulse/ai-music-detective-inside-studio-robo-humaniser-freelancer-com-o1toc">Freelancer.com — The AI Music Detective</a></li>
+          </ul>
         </div>
       </section>
       <section id="cv">
